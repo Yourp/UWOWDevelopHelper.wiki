@@ -1,12 +1,14 @@
 ﻿# Руководство по настройке
-[вывывывыв](Scripts & Classes)
+
 В главном окне программы нажмите кнопку настроек.
 
 ![](Img/Setting_Button.jpg)
 
 В появившимся окне будет 3 категории, которые необходимо настроить:
 
-![](Img/Setting_category.jpg)
+* [Database](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings/database)
+* [Scripts & Classes](Img/Setting_category.jpg)
+* [SQL & Saves](Img/Setting_category.jpg)
 
 # Database
 
