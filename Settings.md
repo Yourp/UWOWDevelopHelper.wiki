@@ -6,9 +6,9 @@
 
 В появившимся окне будет 3 категории, которые необходимо настроить:
 
-* [Database](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings/#database)
-* [Scripts & Classes](Img/Setting_category.jpg)
-* [SQL & Saves](Img/Setting_category.jpg)
+* [Database](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings#database)
+* [Scripts & Classes](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings#scripts--classes)
+* [SQL & Saves](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings#sql--saves)
 
 # Database
 
