@@ -1,6 +1,6 @@
 # Генерация шаблонов скриптов
 
-Перед первой генерацией необходимо [настроить](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings) программу!
+Перед первой генерацией необходимо [настроить](Settings) программу!
 
 ## Выбираем класс персонажа
 
@@ -34,7 +34,7 @@
 
 Выбираем необходимые нам регистры:
 
-![](Img/ScriptName.jpg)
+![](Img/RegSelect.jpg)
 
 Перед добавлением, в строке ***Function Name*** можно установить название метода для этого регистра.
 Добавляем регистр кнопкой ![Add Register](Img/AddRegButt.jpg) или с помощью клавиши ***Enter***.
@@ -52,7 +52,7 @@
 ![](Img/Generate.jpg)
 
 Программа проанализирует нужный `.cpp`
- [файл](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings#scripts--classes)
+ [файл](Settings#scripts--classes)
  скрипта и создаст в нем класс этого скрипта:
 ```
 /** 111111 222222 333333 444444 555555 */
@@ -85,9 +85,9 @@ class spell_pri_TEST_SCRIPT : public AuraScript
 ```
 
 Зарегистрирует скрипт в 
-[базу данных](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings#database)
+[базу данных](Settings#database)
  и автоматически создаст `.sql` 
-[файл](Settings#database)
+[файл](Settings#sql--saves)
  с кодом для отправки в репозиторий:
 ```
 INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES ('111111', 'spell_pri_TEST_SCRIPT');
