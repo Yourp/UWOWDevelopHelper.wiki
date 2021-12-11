@@ -87,7 +87,7 @@ class spell_pri_TEST_SCRIPT : public AuraScript
 Зарегистрирует скрипт в 
 [базу данных](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings#database)
  и автоматически создаст `.sql` 
-[файл](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings#sql--saves)
+[файл](https://github.com/Yourp/UWOWDevelopHelper/wiki/Settings#database)
  с кодом для отправки в репозиторий:
 ```
 INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES ('111111', 'spell_pri_TEST_SCRIPT');
