@@ -54,7 +54,7 @@
 Программа проанализирует нужный `.cpp`
  [файл](Settings#scripts--classes)
  скрипта и создаст в нем класс этого скрипта:
-```
+`
 /** 111111 222222 333333 444444 555555 */
 class spell_pri_TEST_SCRIPT : public AuraScript
 {
@@ -82,18 +82,18 @@ class spell_pri_TEST_SCRIPT : public AuraScript
         AfterDispel += AuraDispelFn(spell_pri_TEST_SCRIPT::HandleAfterDispel);
     }
 };
-```
+`
 
 Зарегистрирует скрипт в 
 [базу данных](Settings#database)
  и автоматически создаст `.sql` 
-[файл](Settings#sqlsaves)
+[файл](Settings#sql--saves)
  с кодом для отправки в репозиторий:
-```
+`
 INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES ('111111', 'spell_pri_TEST_SCRIPT');
 INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES ('222222', 'spell_pri_TEST_SCRIPT');
 INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES ('333333', 'spell_pri_TEST_SCRIPT');
 INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES ('444444', 'spell_pri_TEST_SCRIPT');
 INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES ('555555', 'spell_pri_TEST_SCRIPT');
-```
+`
 
