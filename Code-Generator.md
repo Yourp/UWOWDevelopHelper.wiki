@@ -87,7 +87,7 @@ class spell_pri_TEST_SCRIPT : public AuraScript
 Зарегистрирует скрипт в 
 [базу данных](Settings#database)
  и автоматически создаст `.sql` 
-[файл](Settings#sql--saves)
+[файл](Settings#sqlsaves)
  с кодом для отправки в репозиторий:
 ```
 INSERT INTO `spell_script_names` (`spell_id`, `ScriptName`) VALUES ('111111', 'spell_pri_TEST_SCRIPT');
